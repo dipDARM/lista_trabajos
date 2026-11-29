@@ -1,6 +1,5 @@
-import React from 'react'
 
-const Hero = (props) => {
+const Hero = ({ titulo="Conviertete en un desarollador de React", subtitulo="Encuentraa el trabajo de React que se adapte a tus habilidades y necesidades" }) => {
   return (
     <section className="bg-indigo-700 py-20 mb-4">
       <div
@@ -10,10 +9,10 @@ const Hero = (props) => {
           <h1
             className="text-4xl font-extrabold text-white sm:text-5xl md:text-6xl"
           >
-            {props.titulo}
+            {titulo}
           </h1>
           <p className="my-4 text-xl text-white">
-            {props.subtitulo}
+            {subtitulo}
           </p>
         </div>
       </div>
