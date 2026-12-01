@@ -2,7 +2,7 @@ import { useParams, useLoaderData, useNavigate } from "react-router"
 import { useState } from "react"
 import { toast } from "react-toastify"
 
-const EditJobPage = (updteJobSubmit) => {
+const EditJobPage = (updateJobSubmit) => {
     const job = useLoaderData()
     const navigate = useNavigate
     const { id } = useParams()
@@ -34,7 +34,7 @@ const EditJobPage = (updteJobSubmit) => {
                     contactPhone
                 }
             }
-            updteJobSubmit(updatedJob)
+            updateJobSubmit(updatedJob)
     
             toast.success("Job actualizado correctamente")
     
